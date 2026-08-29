@@ -1,0 +1,200 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitZone | Fitness Trainer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== Navbar ========== -->
+<header class="navbar">
+  <div class="logo-container">
+  <div class="logo">FitZone</div>
+  <img src="assets/images/logo.jpg" alt="">
+  </div>
+  <nav class="nav-menu">
+    <a href="#classes">Schedule</a>
+    <a href="#pricing">Plans</a>
+    <a href="#contact">Contact</a>
+    <a href="#testimonials">Testimonials</a>
+  </nav>
+</header>
+
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="container hero__content">
+      <h2>Your Fitness Journey Begins Here</h2>
+      <p>Join our community and get fit with the best personal trainers.</p>
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- ===== Class Schedules Section ===== -->
+<section id="classes" class="classes">
+  <div class="container">
+    <h2 class="section-title">Class Schedules</h2>
+
+    <div class="tabs">
+      <button class="tab active" data-day="monday">Monday</button>
+      <button class="tab" data-day="tuesday">Tuesday</button>
+      <button class="tab" data-day="wednesday">Wednesday</button>
+    </div>
+
+    <div class="tab-content active" id="monday">
+      <ul class="class-list">
+        <li><strong>6 AM:</strong> Cardio Burn</li>
+        <li><strong>10 AM:</strong> Yoga Flow</li>
+        <li><strong>5 PM:</strong> HIIT Training</li>
+      </ul>
+    </div>
+
+    <div class="tab-content" id="tuesday">
+      <ul class="class-list">
+        <li><strong>7 AM:</strong> Pilates</li>
+        <li><strong>11 AM:</strong> Strength Circuit</li>
+        <li><strong>6 PM:</strong> Boxing Fit</li>
+      </ul>
+    </div>
+
+    <div class="tab-content" id="wednesday">
+      <ul class="class-list">
+        <li><strong>8 AM:</strong> Stretch + Core</li>
+        <li><strong>12 PM:</strong> Spin Class</li>
+        <li><strong>7 PM:</strong> Bootcamp</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Trainer Bios Section ===== -->
+<section id="trainers" class="trainers">
+  <div class="container">
+    <h2 class="section-title">Meet Our Trainers</h2>
+    <div class="trainer-grid">
+      <div class="trainer-card">
+        <img src="assets/images/trainer1.jpg" alt="Trainer 1">
+        <h3>Sarah Johnson</h3>
+        <p>HIIT & Strength Coach with 8+ years experience in athlete performance training.</p>
+      </div>
+
+      <div class="trainer-card">
+        <img src="assets/images/trainer2.jpg" alt="Trainer 2">
+        <h3>Mike Carter</h3>
+        <p>Certified Boxing Instructor and former pro fighter. Focused on endurance & technique.</p>
+      </div>
+
+      <div class="trainer-card">
+        <img src="assets/images/trainer3.jpg" alt="Trainer 3">
+        <h3>Lisa Chen</h3>
+        <p>Yoga & Flexibility Expert. Passionate about wellness, balance, and core strength.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========== Pricing Plans Section ========== -->
+<section class="pricing" id="pricing">
+  <h2 class="section-title">Membership Plans</h2>
+  <div class="pricing-cards">
+    <div class="pricing-card">
+      <h3>Basic</h3>
+      <p class="price">$30/mo</p>
+      <ul>
+        <li>Access to gym equipment</li>
+        <li>1 group class/week</li>
+        <li>Email support</li>
+      </ul>
+      <button>Get Started</button>
+    </div>
+
+    <div class="pricing-card popular">
+      <h3>Standard</h3>
+      <p class="price">$50/mo</p>
+      <ul>
+        <li>Access to all classes</li>
+        <li>Unlimited gym access</li>
+        <li>Priority support</li>
+      </ul>
+      <button>Get Started</button>
+    </div>
+
+    <div class="pricing-card">
+      <h3>Premium</h3>
+      <p class="price">$75/mo</p>
+      <ul>
+        <li>All Standard benefits</li>
+        <li>1-on-1 coaching</li>
+        <li>Personalized plan</li>
+      </ul>
+      <button>Get Started</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Contact Form Section ========== -->
+<section class="contact" id="contact">
+  <h2 class="section-title">Get in Touch</h2>
+  <form class="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- ========== Testimonials Section ========== -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <h2 class="section-title">What Our Clients Say</h2>
+
+    <div class="testimonial-carousel" aria-live="polite">
+      <div class="testimonial active">
+        <p>"Training with Sarah changed my life. I feel stronger and more confident than ever!"</p>
+        <h4>- Emily R.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Lisa's yoga sessions brought peace and flexibility back into my routine."</p>
+        <h4>- James K.</h4>
+      </div>
+      <div class="testimonial">
+        <p>"I’ve tried many gyms, but this one truly feels like a community."</p>
+        <h4>- Mia A.</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========== Footer ========== -->
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Classes</a>
+    <a href="#">Trainers</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="footer-social">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+  </div>
+
+  <p>&copy; 2025 FitLife Gym. All rights reserved.</p>
+
+  <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+</footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

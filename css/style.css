@@ -1,0 +1,586 @@
+
+/* css/style.css */
+:root {
+  --main-color: #ffcc00;
+  --accent-color: #0077cc;
+  --text-light: #f5f5f5;
+  --text-dark: #222;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  padding: 1.5rem 0;
+  background: #1580c2;
+}
+
+/* ========== Navbar ========== */
+:root {
+  --text-color: white;
+}
+
+/* ========== Navbar ========== */
+.navbar {
+  background-color: #0077cc;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo container holds text and image */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Logo text */
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Logo image */
+.logo-container img {
+  height: 50px;
+  width: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.logo-container img:hover {
+  transform: scale(1.05); /* Subtle hover effect */
+  border-color: yellow;
+}
+
+/* Navigation links */
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-menu a {
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #ffcc00;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .nav-menu a {
+    padding: 0.5rem 0;
+  }
+}
+
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background: 
+    linear-gradient(to bottom right, rgba(0, 0, 0, 0.6), rgba(0, 119, 204, 0.6)),
+    url('../assets/images/hero.jpg') center/cover no-repeat;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 60vh;
+  max-height: 80vh;
+  overflow: hidden;
+}
+
+.hero__content {
+  width: 100%;
+  color: #f0f0f0;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #ddd;
+}
+
+.btn {
+  background: #ffcc00; /* Brighter and fitness-themed */
+  color: #000;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #e6b800;
+}
+
+
+/* ===== Class Schedules Section ===== */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #d8dbde; /* Primary accent */
+}
+
+.classes {
+  padding: 4rem 0;
+ background: 
+    linear-gradient(to bottom right, rgba(0, 0, 0, 0.6), rgba(0, 119, 204, 0.6)),
+    url('../assets/images/hero.jpg') center/cover no-repeat;
+  color: #333;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 0.6rem 1.2rem;
+  background: #0077cc; /* Match brand */
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.tab:hover {
+  background: #005fa3;
+}
+
+.tab.active {
+  background: #ffcc00;
+  color: #000;
+}
+
+.tab-content {
+  display: none;
+  text-align: center;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.class-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.class-list li {
+  margin: 0.8rem 0;
+  font-size: 1.1rem;
+}
+
+
+/* ===== Trainers Section ===== */
+.trainers {
+  padding: 4rem 2rem;
+  background-color: #f5f5f5;
+  text-align: center;
+}
+
+.trainer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.trainer-card {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: translateY(-5px);
+}
+
+.trainer-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.trainer-card h3 {
+  color: var(--main-color);
+  margin-bottom: 0.5rem;
+}
+
+.trainer-card p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+/* ========== Class Schedule ========== */
+.schedule {
+  background-color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.schedule-table {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.schedule-table .day {
+  background-color: rgb(26, 25, 25);
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  width: 250px;
+}
+
+.schedule-table .day h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #0077cc;
+}
+
+.schedule-table .day p {
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+@media (max-width: 600px) {
+  .schedule-table {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ========== Pricing Plans ========== */
+.pricing {
+  background-color: #f1ece8; /* Match Class Schedules background */
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #f0f0f0;
+}
+
+/* .pricing .section-title */
+.pricing .section-title {
+  font-size: 2rem;
+  color: #0077cc; /* Match titles in dark sections */
+}
+
+.pricing-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.pricing-card {
+  background: 
+    linear-gradient(to bottom right, rgba(0, 0, 0, 0.6), rgba(0, 119, 204, 0.6)),
+    url('../assets/images/hero.jpg') center/cover no-repeat;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(234, 222, 222, 0.1);
+  padding: 2rem;
+  width: 280px;
+  transition: transform 0.3s ease;
+   border: 2px solid #0c202e;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+}
+
+.pricing-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #f0f0f0;
+  
+}
+
+.price {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  color: #ede9e9;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.pricing-card ul li {
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.pricing-card button {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.pricing-card button:hover {
+  background-color: #005fa3;
+}
+
+.pricing-card.popular {
+  border: 2px solid #0077cc;
+}
+
+/* ========== Contact Form ========== */
+
+.contact {
+ background: 
+    linear-gradient(to bottom right, rgba(119, 118, 118, 0.6), rgba(0, 119, 204, 0.6)),
+    url('../assets/images/hero.jpg') center/cover no-repeat;
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #f0f0f0;
+}
+
+.contact .section-title {
+  color: #f0f0f0;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #555; /* subtle border for dark bg */
+  background-color: #eef3f4;
+  color: #000;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #000;
+}
+
+.contact-form button {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 1rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #d7dadc;
+}
+
+
+/* ========== Testimonials ========== */
+.testimonials {
+  background-color: #eaf3f9;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.testimonial-carousel {
+  position: relative;
+  max-width: 700px;
+  margin: 2rem auto 0;
+}
+
+.testimonial {
+  display: none;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-style: italic;
+}
+
+.testimonial.active {
+  display: block;
+  animation: fade 0.5s ease-in-out;
+}
+
+.testimonial h4 {
+  margin-top: 1rem;
+  color: #5e6163;
+  font-weight: 600;
+}
+
+.testimonial p {
+  margin-top: 1rem;
+  color: #5e6163;
+  font-weight: 600;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* ========== Footer ========== */
+.footer {
+  background: linear-gradient(to bottom right, rgba(0, 0, 0, 0.6), rgba(0, 119, 204, 0.6));
+  color: #cbd5e0; /* Light gray text */
+  padding: 3rem 1.5rem;
+  text-align: center;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Styles for footer navigation links */
+.footer-links {
+    display: flex;
+    flex-direction: column; /* Stack vertically on small screens */
+    gap: 1rem; /* Space between links */
+    margin-bottom: 2rem;
+    font-weight: 500; /* Medium font weight */
+}
+
+.footer-links a {
+    color: #031120; /* Link color */
+    text-decoration: none;
+    transition: color 0.2s ease-in-out; /* Smooth hover effect */
+}
+
+.footer-links a:hover {
+    color:var(--main-color); /* Blue on hover, similar to Tailwind's blue-500 */
+}
+
+/* Styles for footer social media icons */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem; /* Space between icons */
+    margin-bottom: 2rem;
+}
+
+.footer-social a {
+    color: #a0aec0; /* Slightly darker icon color */
+    font-size: 1.75rem; /* Larger icon size */
+    transition: color 0.2s ease-in-out, transform 0.2s ease-in-out; /* Smooth hover effect */
+}
+
+.footer-social a:hover {
+    color:var(--main-color);  /* Blue on hover */
+    transform: translateY(-3px); /* Slight lift effect */
+}
+
+/* Copyright text styling */
+.footer p {
+    font-size: 0.875rem; /* Small text size */
+    color: #718096; /* Even darker gray for copyright */
+    margin-top: 2rem; /* Space above copyright */
+}
+
+/* Back-to-top button styling */
+.back-to-top {
+    position: absolute;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: #3b82f6; /* Blue background */
+    color: black;
+    width: 2.5rem; /* Fixed width and height for a circular button */
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px; /* Fully rounded/circular */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    transition: background-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+    text-decoration: none; /* Remove underline */
+}
+
+.back-to-top:hover {
+    background-color: #2563eb; /* Darker blue on hover */
+    transform: translateY(-5px); /* Lift further on hover */
+}
+
+/* Responsive adjustments for larger screens (e.g., tablets and desktops) */
+@media (min-width: 768px) {/* Tailwind's 'md' breakpoint */
+    .footer-links {
+        flex-direction: row; /* Display horizontally */
+        justify-content: center; /* Center links */
+        gap: 2.5rem; /* More space between links */
+    }
+
+    .footer p {
+        margin-top: 1.5rem; /* Adjust margin for larger screens */
+    }
+  }
